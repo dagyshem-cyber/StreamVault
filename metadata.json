@@ -1,0 +1,6 @@
+{
+  "name": "StreamVault",
+  "description": "Offline-ready video streaming and media downloader hub with TikTok, YouTube, and VidMate workspaces, local accounts, and zero-data playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
